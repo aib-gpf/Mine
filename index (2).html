@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#062b20">
+  <title>A Little Christmas Surprise ❤️</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  
+  
+<!-- PASSWORD SCREEN -->
+
+<div class="password-screen" id="passwordScreen">
+
+  <div class="password-card">
+
+    <div class="lock-icon">🔐</div>
+
+    <p class="password-label">A SECRET CHRISTMAS SURPRISE</p>
+
+    <h1>Someone Special ❤️</h1>
+
+    <p class="password-description">
+      A little surprise is waiting for you.
+      Enter the secret password to unlock it.
+    </p>
+
+    <form id="passwordForm">
+
+      <input
+        type="password"
+        id="passwordInput"
+        placeholder="Enter secret password"
+        maxlength="4"
+        inputmode="numeric"
+        autocomplete="off"
+        required
+      >
+
+      <p class="password-error" id="passwordError">
+        Incorrect password! Try again ❤️
+      </p>
+
+      <button type="submit" class="unlock-btn">
+        Unlock My Surprise ✨
+      </button>
+
+    </form>
+
+    <p class="password-footer">
+      MADE WITH LOVE ❤️
+    </p>
+
+  </div>
+
+</div>
+
+
+  <div class="snow" id="snow"></div>
+  <div class="light-string">✦ · ✧ · ✦ · ✧ · ✦ · ✧ · ✦</div>
+
+  <button class="music-btn" id="musicBtn">♫ Music: OFF</button>
+
+  <audio id="music" loop>
+    <source src="christmas.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- PAGE 1: WELCOME -->
+
+  <section class="page active" id="page1">
+
+    <div class="welcome-content">
+
+      <div class="top-label">A SPECIAL CHRISTMAS GREETING</div>
+
+      <div class="tree">🎄</div>
+
+      <p class="small-greeting">
+        A little moment of magic, just for
+      </p>
+
+      <h1>Merry Christmas</h1>
+
+      <h2 class="recipient">Tesna Kunjee 🌹</h2>
+
+      <div class="gold-line"></div>
+
+      <p class="intro">
+        Christmas feels a little more special
+        when there's someone wonderful to wish.
+      </p>
+
+      <button class="main-btn" onclick="goToPage(2)">
+        Open Your Surprise <span>→</span>
+      </button>
+
+      <p class="bottom-note">MADE WITH WARM WISHES ✨</p>
+
+    </div>
+
+  </section>
+
+
+  <!-- PAGE 2: PERSONAL LETTER -->
+
+  <section class="page" id="page2">
+
+    <div class="letter-container">
+
+      <div class="top-label">A LETTER FROM THE HEART</div>
+
+      <div class="envelope">💌</div>
+
+      <h1>A Little Letter</h1>
+
+      <p class="letter-subtitle">
+        Some words specially for you...
+      </p>
+
+      <div class="letter-card">
+
+        <p class="dear">Dear Tesna Kunjee 🌹,</p>
+
+        <div class="letter-body">
+
+          <p>
+              Heyyy Tesnaaa! ❤️🎄 Happy Christmas, ente Kunjee! 🎁🥹 I love you sooo much! 💋❤️
+          </p>
+
+          <p>
+            Nammukk idakk kore adiym pinakkangalum okke undaavum alle… 😭😂 Ennalum ninte special days okke happy aayirikkanam enn enikk eppozhum aagraham und. Athukondaanu ee Christmas njan kurach maari nilkkan theerumanichath. Nee nalla happy aayi Christmas enjoy cheyyanam. ❤️Nnu orthittaa 
+          </p>
+
+          <p>
+            Nammukk idakk kore adiym pinakkangalum okke undaavum alle… 😭😂 Ennalum ninte special days okke happy aayirikkanam enn enikk eppozhum aagraham und. Athukondaanu ee Christmas njan kurach maari nilkkan theerumanichath. Nee nalla happy aayi Christmas enjoy cheyyanam ennu orthittaa😌
+          </p>
+
+          <p>
+        Njan eppozhum adi undaakkum, pinangum… enikk thanne ariyaam 😭🥹 Pakshe chilappol enne thanne control cheyyan pattunnilla 🥲 Athokke ninne hurt cheythittundenkil sorry ketto, patti poyathaa 🥺❤️‍🩹 Enthokke aanelum nee enikk orupaad special aanu 🫶🏻💗 Nee happy aayi Christmas enjoy cheyyanam ketto! 🎄🎅🏻🎁✨ Ninte ella dreams-um nadakkatte, eppozhum ingane chirichond irikkanam 😚🌹💋 I love you sooo much, my favourite person! ❤️‍🔥😘🧿
+        happy christmas 🎄 🎁 
+          </p>
+
+        </div>
+
+        <div class="signature">
+          With lots and lots of love,<br>
+          Yours,<br>
+          <span>Aibal (Muth)</span> 😌💋❤️
+        </div>
+
+      </div>
+
+      <button class="main-btn" onclick="goToPage(3)">
+        One More Surprise <span>→</span>
+      </button>
+
+      <button class="back-btn" onclick="goToPage(1)">
+        ← Go Back
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- PAGE 3: FINAL GIFT -->
+
+  <section class="page" id="page3">
+
+    <div class="final-content">
+
+      <div class="top-label">ONE LAST LITTLE THING</div>
+
+      <h1>A Christmas Gift</h1>
+
+      <p class="gift-instruction">
+        There's something waiting for you...
+      </p>
+
+      <button class="gift-box" id="giftBox"
+        aria-label="Open Christmas gift">
+
+        <span class="gift-lid"></span>
+        <span class="gift-ribbon"></span>
+        <span class="gift-body">🎁</span>
+
+      </button>
+
+      <p class="click-text" id="clickText">
+        TAP THE GIFT TO OPEN
+      </p>
+
+      <div class="hidden-message" id="hiddenMessage">
+
+        <div class="sparkle">✨</div>
+
+        <h2>You're Special!</h2>
+
+        <!-- EDIT YOUR SECOND LETTER HERE -->
+
+        <p>
+          Penne, naale nalla oru Christmas aavatte ttoo! 🎄🎅🏻✨ Njan adi undaakkoola, nee nalla happy aayi Christmas enjoy cheyyane! 🥹🫶🏻💗 I love you sooo much, ente Kuripe! 💋🌹❤️‍🔥😘]
+        </p>
+
+        <p class="final-wish">
+          May your days always be filled with happiness,
+          warmth and countless reasons to smile.
+        </p>
+
+        <div class="final-heart">❤️</div>
+
+        <p class="merry">Merry Christmas!</p>
+
+      </div>
+
+      <button class="back-btn" onclick="goToPage(1)">
+        ↻ Start Again
+      </button>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
